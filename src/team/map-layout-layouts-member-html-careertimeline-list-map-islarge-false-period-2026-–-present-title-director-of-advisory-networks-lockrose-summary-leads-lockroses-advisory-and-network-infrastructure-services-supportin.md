@@ -5,7 +5,7 @@ role: Director of Advisory and Networks
 qualifications: IEng MICE MIET
 email: james.kennerley@lockrose.com
 linkedin: https://www.linkedin.com/in/james-kennerley-74753883/
-image: /images/team/img_7674.jpeg
+image: /images/team/jameskennerley-1.jpg
 careerTimeline:
   - isLarge: false
     period: 2026 – Present
