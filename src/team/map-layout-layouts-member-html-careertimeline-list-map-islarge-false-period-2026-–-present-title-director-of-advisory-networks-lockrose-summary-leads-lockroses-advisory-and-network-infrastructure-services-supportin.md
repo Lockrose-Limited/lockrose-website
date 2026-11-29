@@ -58,3 +58,11 @@ careerTimeline:
     period: 2008 – 2012
     title: Assistant Structures Engineer - Essex County Council
 ---
+James works at the point where electricity network policy becomes infrastructure investment. As Director of Advisory & Networks, he advises on the regulatory, commercial and technical arrangements that determine how new transmission infrastructure is brought to market and delivered.
+
+
+His work includes helping develop Great Britain’s Early Competition Model and emerging CATO frameworks, alongside Ofgem, DESNZ, transmission owners, investors and government stakeholders. Through roles at NESO and in consultancy, he has contributed to the reforms opening transmission delivery to competition.
+James also brings direct experience of delivering the assets behind those policies. During his time at National Grid Electricity Transmission, he held a senior leadership role on the £1 billion London Power Tunnels 2 programme and managed a portfolio of transmission investment projects.
+
+
+With more than 18 years in the sector, he helps clients assess what changing network arrangements mean for their investments and delivery plans, connecting regulatory requirements with the engineering and commercial realities of building the networks needed for the UK’s transition to net zero.
