@@ -5,11 +5,16 @@ role: Director
 qualifications: CEng MICE MBA
 email: mac.betru@lockrose.com
 linkedin: https://www.linkedin.com/in/mac-betru-21720766/
-image: "macbetru-1.jpg"
+image: macbetru-1.jpg
+summary: Mac leads our Engineering and Construction Assurance business, drawing
+  on a background in civil engineering design, asset management and transmission
+  delivery. He helps clients and project teams strengthen technical standards,
+  manage risk and coordinate complex interfaces so programmes are delivered
+  successfully.
 careerTimeline:
   - isLarge: false
     period: 2026 – Present
-    title: Director of Engineering and Construction Assurance, Lockrose
+    title: Director, Lockrose
     summary: Leads the Engineering and Construction Assurance business unit,
       developing the company's capability in engineering governance, technical
       assurance, construction oversight and quality management across energy and
