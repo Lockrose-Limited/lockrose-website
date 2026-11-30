@@ -41,3 +41,10 @@ careerTimeline:
       solutions were implemented safely and in accordance with project
       requirements.
 ---
+Mac Betru is a Chartered Civil Engineer and Director of Engineering and Construction Assurance at Lockrose, with over 15 years' experience across the infrastructure and energy sectors. Having worked at Arup, Network Rail and National Grid, he brings a breadth of experience spanning civil engineering design, infrastructure asset management and the delivery of major electricity transmission projects. This combination of technical and project delivery experience gives him a strong understanding of the challenges involved in delivering complex infrastructure programmes.
+
+
+At Lockrose, Mac leads the Engineering and Construction Assurance business unit, focusing on engineering governance, technical assurance, construction oversight and quality management. He works with clients and project teams to strengthen technical standards, manage engineering and construction risks, coordinate complex interfaces and support the successful delivery of infrastructure programmes.
+
+
+Mac holds an MBA from Imperial College Business School, an MSc in Soil Mechanics from Imperial College London and a BEng in Civil Engineering. He is a Chartered Member of the Institution of Civil Engineers (MICE) and an accredited ICE mentor.
