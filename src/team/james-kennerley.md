@@ -1,15 +1,19 @@
 ---
 layout: layouts/member.html
 name: James Kennerley
-role: Director of Advisory and Networks
+role: Director
 qualifications: IEng MICE MIET
 email: james.kennerley@lockrose.com
 linkedin: https://www.linkedin.com/in/james-kennerley-74753883/
-image: "jameskennerley.jpg"
+image: jameskennerley.jpg
+summary: James works where electricity network policy meets infrastructure
+  investment. Having helped shape early competition in transmission and led
+  major delivery at National Grid, he helps clients connect regulatory change
+  with the engineering and commercial realities of building new networks.
 careerTimeline:
   - isLarge: false
     period: 2026 – Present
-    title: Director of Advisory & Networks, Lockrose
+    title: Director, Lockrose
     summary: Leads Lockrose's advisory and network infrastructure services,
       supporting clients across electricity transmission, infrastructure
       investment, network competition and major programme delivery. Advises
