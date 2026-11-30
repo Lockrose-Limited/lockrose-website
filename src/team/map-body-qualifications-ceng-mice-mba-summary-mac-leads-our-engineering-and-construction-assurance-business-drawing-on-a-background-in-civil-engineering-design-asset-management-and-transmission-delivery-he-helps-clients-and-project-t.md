@@ -5,6 +5,7 @@ role: Director
 qualifications: CEng MICE MBA
 email: mekuria.betru@lockrose.com
 linkedin: https://www.linkedin.com/in/mac-betru-21720766/
+image: /images/team/macbetru-1.jpg
 summary: Mac leads our Engineering and Construction Assurance business, drawing
   on a background in civil engineering design, asset management and transmission
   delivery. He helps clients and project teams strengthen technical standards,
