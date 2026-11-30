@@ -5,7 +5,7 @@ role: Director
 qualifications: CEng MICE MBA
 email: mac.betru@lockrose.com
 linkedin: https://www.linkedin.com/in/mac-betru-21720766/
-image: /images/team/macbetru-1.jpg
+image: "macbetru-1.jpg"
 careerTimeline:
   - isLarge: false
     period: 2026 – Present
