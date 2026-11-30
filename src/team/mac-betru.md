@@ -1,6 +1,7 @@
 ---
 layout: layouts/member.html
 name: Mac Betru
+order: 3
 role: Director
 qualifications: CEng MICE MBA
 email: mac.betru@lockrose.com

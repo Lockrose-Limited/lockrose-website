@@ -47,7 +47,8 @@
 
 <h2>Also meet</h2>
 
-{% set otherMembers = helpers.getSiblingContent(collections.team, page, 2, false) %}
+{% set orderedMembers = collections.team | sort(false, false, "data.order") %}
+{% set otherMembers = helpers.getSiblingContent(orderedMembers, page, orderedMembers.length, false) %}
 {% for member in otherMembers %}
 <article class="item-team-list">
 

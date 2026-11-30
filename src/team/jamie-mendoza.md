@@ -1,6 +1,7 @@
 ---
 layout: "layouts/member.html"
 name: "Jamie Mendoza"
+order: 2
 role: "Managing Director"
 qualifications: "FAPM ChPP"
 location: ""

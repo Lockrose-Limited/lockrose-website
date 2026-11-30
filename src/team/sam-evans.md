@@ -1,6 +1,7 @@
 ---
 layout: layouts/member.html
 name: Sam Evans
+order: 1
 role: Managing Director
 qualifications: FAPM
 location: ""

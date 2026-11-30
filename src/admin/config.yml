@@ -1230,7 +1230,8 @@ collections:
     label: Team members
     folder: src/team
     create: true
-    slug: '{{slug}}'
+    identifier_field: name
+    slug: '{{fields.name}}'
     preview_path: team/{{slug}}
     fields:
       - label: Layout
@@ -1240,7 +1241,13 @@ collections:
       - label: Name
         name: name
         widget: string
-        required: false
+        required: true
+      - label: Order
+        name: order
+        widget: number
+        value_type: int
+        min: 1
+        default: 100
       - label: Role
         name: role
         widget: string
@@ -1269,8 +1276,8 @@ collections:
         name: image
         widget: image
         required: false
-        media_folder: src/images/team
-        public_folder: /images/team
+        media_folder: /src/images
+        public_folder: ''
       - label: Summary
         name: summary
         widget: text

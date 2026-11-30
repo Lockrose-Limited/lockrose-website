@@ -1,6 +1,7 @@
 ---
 layout: layouts/member.html
 name: James Kennerley
+order: 4
 role: Director
 qualifications: IEng MICE MIET
 email: james.kennerley@lockrose.com

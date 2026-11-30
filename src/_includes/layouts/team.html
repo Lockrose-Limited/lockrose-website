@@ -11,7 +11,7 @@
 
 <div class="layout" data-layout="zagreb">
 
-{% for member in collections.team %}
+{% for member in collections.team | sort(false, false, "data.order") %}
 <article class="item-team">
 
 {% if member.data.image %}
